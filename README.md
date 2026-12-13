@@ -1,1 +1,0 @@
-# SoftwarePersona_Mobil_Uygulama_Geli-tirme_Projesi

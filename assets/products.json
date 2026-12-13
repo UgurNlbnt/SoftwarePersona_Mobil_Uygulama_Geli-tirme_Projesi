@@ -1,0 +1,262 @@
+[
+  {
+    "id": 18,
+    "name": "AirPods Max",
+    "price": 549,
+    "category": "Ses",
+    "description": "Kulak üstü tasarım ve aktif gürültü engelleme sayesinde kalabalıkta bile müziğe odaklanabilirsin. Örgü baş bandı ağırlığı dağıtırken yumuşak yastıklar kulağını sarar.",
+    "image": "assets/images/airpods_max.webp",
+    "specs": [
+      "Dinamik sürücü",
+      "Aktif gürültü engelleme",
+      "Uzamsal ses"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "HomePod mini",
+    "price": 99,
+    "category": "Ses",
+    "description": "Küçük gövdesiyle kitaplığa ya da çalışma masasına sığar. Sesi her yöne yaydığı için odanın farklı köşelerinden de müzik dinleyebilirsin.",
+    "image": "assets/images/homepod_mini.webp",
+    "specs": [
+      "360° ses",
+      "8,4 cm yükseklik",
+      "5 renk"
+    ]
+  },
+  {
+    "id": 1,
+    "name": "iPhone 15 Pro",
+    "price": 999,
+    "category": "Telefon",
+    "description": "Hafif titanyum gövdeye ve 48 MP ana kameraya sahip. Eylem düğmesine en çok kullandığın kısayolu atayabilirsin.",
+    "image": "assets/images/iphone.webp",
+    "specs": [
+      "A17 Pro",
+      "Titanyum",
+      "48 MP kamera"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Watch Ultra 2",
+    "price": 799,
+    "category": "Saat",
+    "description": "Açık havada kolay okunan parlak ekranıyla uzun yürüyüşlere eşlik eder. Çift frekanslı GPS ile rotanı takip edebilirsin.",
+    "image": "assets/images/watch.webp",
+    "specs": [
+      "Titanyum",
+      "3.000 nit",
+      "Çift frekanslı GPS"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "MacBook Pro 16 inç",
+    "price": 2499,
+    "category": "Mac",
+    "description": "Geniş ekranı ve M3 Max işlemcisiyle video düzenleme ve 3B tasarım için geliştirilmiş bir dizüstü bilgisayar. HDMI ve SD kart bağlantıları gövde üzerinde yer alıyor.",
+    "image": "assets/images/macbook.webp",
+    "specs": [
+      "M3 Max",
+      "Liquid Retina XDR",
+      "22 saate kadar pil"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "iPhone 15",
+    "price": 799,
+    "category": "Telefon",
+    "description": "Renkli cam arka yüzey ve alüminyum çerçeve bir arada. Dynamic Island üzerinden devam eden işlemleri takip edebilirsin.",
+    "image": "assets/images/iphone_pink.webp",
+    "specs": [
+      "A16 Bionic",
+      "48 MP kamera",
+      "USB-C"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "iPad Pro 12,9 inç",
+    "price": 1099,
+    "category": "Tablet",
+    "description": "Geniş XDR ekranda çizim yapabilir, videolarını düzenleyebilirsin. Apple Pencil ekrana yaklaşırken kalemin izini önceden gösterir.",
+    "image": "assets/images/ipad.webp",
+    "specs": [
+      "M2",
+      "Liquid Retina XDR",
+      "Apple Pencil"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "AirPods Pro 2",
+    "price": 249,
+    "category": "Ses",
+    "description": "Uyarlanabilir ses özelliği çevrendeki gürültüye göre dinleme deneyimini ayarlar. Şarj kutusunda USB-C bağlantısı bulunur.",
+    "image": "assets/images/airpods.webp",
+    "specs": [
+      "H2",
+      "Uzamsal ses",
+      "USB-C"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "iPhone 15 Plus",
+    "price": 899,
+    "category": "Telefon",
+    "description": "Büyük ekranı video izlemeyi ve yazı okumayı kolaylaştırır. Portre modunda çekimden sonra da odağı değiştirebilirsin.",
+    "image": "assets/images/iphone_yellow.webp",
+    "specs": [
+      "A16 Bionic",
+      "6,7 inç",
+      "48 MP kamera"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "iPhone 14",
+    "price": 699,
+    "category": "Telefon",
+    "description": "Çift kamera sistemi düşük ışıkta daha fazla ayrıntı yakalar. Ön yüzeyi Ceramic Shield ile korunur.",
+    "image": "assets/images/iphone_blue.webp",
+    "specs": [
+      "A15 Bionic",
+      "6,1 inç",
+      "Çift kamera"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "iPhone SE",
+    "price": 429,
+    "category": "Telefon",
+    "description": "Tek elle kullanıma uygun küçük ekran ve fiziksel ana ekran düğmesi bir arada. Parmak izinle kilidi açabilirsin.",
+    "image": "assets/images/iphone_se.webp",
+    "specs": [
+      "A15 Bionic",
+      "4,7 inç",
+      "Touch ID"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "MacBook Pro 14 inç",
+    "price": 1599,
+    "category": "Mac",
+    "description": "Taşınabilir bir gövdede yüksek performans sunar. Altı hoparlörlü ses sistemiyle müzik projelerini dinleyebilirsin.",
+    "image": "assets/images/macbook_silver.webp",
+    "specs": [
+      "M3 Pro",
+      "14,2 inç",
+      "HDMI ve SDXC"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "MacBook Air 15 inç",
+    "price": 1299,
+    "category": "Mac",
+    "description": "Geniş ekranına iki pencereyi yan yana yerleştirebilirsin. Fansız tasarımı sayesinde sessiz çalışır.",
+    "image": "assets/images/macbook_air.webp",
+    "specs": [
+      "M2",
+      "15,3 inç",
+      "Fansız tasarım"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "MacBook Air 13 inç",
+    "price": 1099,
+    "category": "Mac",
+    "description": "Hafif gövdesiyle gün içinde yanında taşıyabileceğin bir dizüstü bilgisayar. Görüntülü görüşmeler için 1080p kamerası var.",
+    "image": "assets/images/macbook_starlight.webp",
+    "specs": [
+      "M2",
+      "13,6 inç",
+      "18 saate kadar pil"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "iMac",
+    "price": 1299,
+    "category": "Mac",
+    "description": "Bilgisayar ve ekran tek gövdede birleşiyor. İnce tasarımı masada daha fazla çalışma alanı bırakır.",
+    "image": "assets/images/imac.webp",
+    "specs": [
+      "M3",
+      "24 inç 4.5K Retina",
+      "7 renk"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "iPad Air",
+    "price": 599,
+    "category": "Tablet",
+    "description": "Not almak ve çizim yapmak için hafif bir tablet. Magic Keyboard bağlayarak uzun metinleri de rahatça yazabilirsin.",
+    "image": "assets/images/ipad_air.webp",
+    "specs": [
+      "M1",
+      "10,9 inç",
+      "Touch ID"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "iPad mini",
+    "price": 499,
+    "category": "Tablet",
+    "description": "Küçük boyutuyla yolculukta okumak ve hızlıca not almak için uygun. Görüntülü görüşmelerde kamera seni kadrajda tutar.",
+    "image": "assets/images/ipad_mini.webp",
+    "specs": [
+      "A15 Bionic",
+      "8,3 inç",
+      "12 MP kamera"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Watch Series 9",
+    "price": 399,
+    "category": "Saat",
+    "description": "Ellerin doluyken çift dokunuş hareketiyle aramaları yanıtlayabilirsin. Parlak ekranı dışarıda da kolay okunur.",
+    "image": "assets/images/watch_series9.webp",
+    "specs": [
+      "S9 SiP",
+      "Çift dokunuş",
+      "Retina ekran"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Vision Pro",
+    "price": 3499,
+    "category": "Diğer",
+    "description": "Uygulamaları bulunduğun alana yerleştirip gözlerin, ellerin ve sesinle kontrol edebilirsin. Uzamsal ses görüntüye eşlik eder.",
+    "image": "assets/images/vision_pro.webp",
+    "specs": [
+      "visionOS",
+      "Micro OLED",
+      "Uzamsal ses"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "HomePod",
+    "price": 299,
+    "category": "Ses",
+    "description": "Odanın akustiğini algılayarak sesi bulunduğu yere göre ayarlar. Uyumlu ev aksesuarlarını sesli komutla yönetebilirsin.",
+    "image": "assets/images/homepod.webp",
+    "specs": [
+      "Oda algılama",
+      "Akıllı ev",
+      "Siri"
+    ]
+  }
+]

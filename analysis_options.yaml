@@ -1,0 +1,7 @@
+linter:
+  rules:
+    - avoid_print
+    - prefer_const_constructors
+    - use_build_context_synchronously
+    - avoid_unnecessary_containers
+    - prefer_final_fields

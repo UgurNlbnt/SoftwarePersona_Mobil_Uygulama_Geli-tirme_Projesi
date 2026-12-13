@@ -1,0 +1,45 @@
+name: Android kontrolü
+
+on:
+  push:
+    branches: [main]
+    paths: ['lib/**', 'test/**', 'android/**', 'assets/**', 'pubspec.*', '.github/workflows/android.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.32.2'
+          channel: stable
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
+      - run: flutter build apk --debug --target-platform android-x64
+      - name: Sanal makinede KVM erişimini hazırla
+        run: sudo chown "$USER" /dev/kvm
+      - name: Android emülatöründe açılışı kontrol et
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          arch: x86_64
+          script: |
+            adb install build/app/outputs/flutter-apk/app-debug.apk
+            adb shell am start -W com.ugurnlbnt.mini_katalog/.MainActivity
+            sleep 8
+            adb shell pidof com.ugurnlbnt.mini_katalog
+            adb shell uiautomator dump /sdcard/window.xml
+            adb shell cat /sdcard/window.xml | grep 'Keşfet'
